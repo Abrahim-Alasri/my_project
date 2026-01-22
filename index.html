@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مشروع الكلاود - إبراهيم</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="logo">Cloud Project</div>
+      <a class="btn" href="#about">ابدأ</a>
+    </nav>
+
+    <div class="hero-content">
+      <h1>مشروع الكلاود</h1>
+      <p>موقع بسيط تم نشره على GitHub Pages كجزء من التكليف.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#about">عن المشروع</a>
+        <a class="btn ghost" href="#contact">تواصل</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card">
+      <h2>عن المشروع</h2>
+      <p>
+        هذا المشروع عبارة عن صفحة HTML + CSS فقط، الهدف منها تطبيق النشر على منصات الاستضافة.
+      </p>
+
+      <ul class="list">
+        <li>✅ HTML منظم</li>
+        <li>✅ تصميم بسيط بـ CSS</li>
+        <li>✅ جاهز للنشر على GitHub Pages</li>
+      </ul>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>الهدف</h3>
+        <p>إثبات القدرة على رفع مشروع ونشره وإرسال رابط الموقع.</p>
+      </div>
+      <div class="card">
+        <h3>المحتوى</h3>
+        <p>صفحة واحدة مع أقسام: مقدمة، عن المشروع، تواصل.</p>
+      </div>
+      <div class="card">
+        <h3>المنصات</h3>
+        <p>GitHub / Netlify / Firebase / Docker وغيرها حسب المطلوب.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>تواصل</h2>
+      <p>الاسم: إبراهيم</p>
+      <p>المشروع: Cloud Hosting Assignment</p>
+      <p class="hint">ملاحظة: هذا الموقع تعليمي للتكليف فقط.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="y"></span> إبراهيم — مشروع الكلاود</p>
+  </footer>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
